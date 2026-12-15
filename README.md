@@ -1,4 +1,4 @@
-<h1 align="left"><b>QEdge · Industrial AI Operations</b></h1>
+<h1 align="center"><b>QEdge · Industrial AI Operations</b></h1>
 
 <p align="center">
   <img src="qedge_hero.svg" width="100%" alt="QEdge: Inspect, Decide, Connect, Report">
@@ -18,7 +18,7 @@ Each stage has its own page with the same structure: goal → challenges → arc
 
 | # | Stage | What it adds | Key result | Status |
 |---|---|---|---|---|
-| S1 | [Vision](stages/s1-vision.md) | Two-stage inspection: YOLO26n detects, PatchCore judges | mAP50 1.0 · AUROC 0.905 on own parts | ✅ v01 |
+| S1 | [Vision](s1-vision.md) | Two-stage inspection: YOLO26n detects, PatchCore judges | mAP50 1.0 · AUROC 0.905 on own parts | ✅ v01 |
 | S2 | Integration | Inspection API, desktop app, MQTT, IoT gateway, OpenVINO | | 🔜 |
 | S3 | Automation + RAG | n8n orchestration, PostgreSQL, analytics, document Q&A | | 🔜 |
 | S4 | LLMOps | Tracing and evaluation of the LLM parts | | 🔜 |
@@ -43,4 +43,3 @@ Each release (`v01`, `v02`, …) is a snapshot of the repository at the end of a
 
 Automation engineer moving into industrial AI: computer vision at the edge, IIoT and LLM-based operations tooling.
 <!-- PLACEHOLDER: LinkedIn / email -->
-

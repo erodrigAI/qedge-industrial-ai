@@ -1,6 +1,6 @@
 # S1 · Vision
 
-[← Back to overview](../README.md) · Release `v01`
+[← Back to overview](README.md) · Release `v01`
 
 **Find every screw in a photo and decide OK / NOK for each one, without a large set of labelled defects.**
 
@@ -24,14 +24,14 @@ An inspection an industrial line could actually use: it finds screws in any posi
 
 ## 3. Architecture
 
-<p align="center"><img src="../docs/diagrams/s1_pipeline.svg" width="100%" alt="Two-stage inspection: YOLO26n then PatchCore"></p>
+<p align="center"><img src="s1_pipeline.svg" width="100%" alt="Two-stage inspection: YOLO26n then PatchCore"></p>
 
 Two simple jobs instead of one hard one. YOLO needs only boxes (cheap to label). PatchCore learns "normal" from good parts, so it catches defect types it has never seen and shows where the anomaly is.
 
 <details>
 <summary><b>How PatchCore works</b></summary>
 
-<p align="center"><img src="../docs/diagrams/s1_patchcore.svg" width="100%" alt="How PatchCore works in four steps"></p>
+<p align="center"><img src="s1_patchcore.svg" width="100%" alt="How PatchCore works in four steps"></p>
 
 No backpropagation: training fills a memory bank of features from `wide_resnet50_2` (layer2 + layer3).
 </details>
@@ -39,7 +39,7 @@ No backpropagation: training fills a memory bank of features from `wide_resnet50
 <details>
 <summary><b>Development setup</b></summary>
 
-<p align="center"><img src="../docs/diagrams/s1_dev_setup.svg" width="100%" alt="Development setup"></p>
+<p align="center"><img src="s1_dev_setup.svg" width="100%" alt="Development setup"></p>
 
 - One labelling pass gives two datasets: boxes for YOLO, `good/` and `defect/` crops for PatchCore.
 - Split **by source photo**, so the same light and background never land in train and test.
@@ -54,7 +54,7 @@ PatchCore on my own crops first gave **AUROC 0.843**. The error review showed cr
 
 | A · Stretched (0.843) | B · Square, padded (0.905) |
 |---|---|
-| ![stretched](../results/s1/03_errors_stretched.png) | ![square](../results/s1/03b_errors_square.png) |
+| ![stretched](03_errors_stretched.png) | ![square](03b_errors_square.png) |
 
 <details>
 <summary><b>Step 1 · Benchmark: PatchCore on MVTec AD screw</b></summary>
@@ -66,9 +66,9 @@ A public reference before touching my own data.
 | 0.966 | 0.955 | 0.989 |
 
 <!-- PLACEHOLDER: 3-4 heatmaps -->
-![mvtec heatmaps](../results/s1/01_mvtec_heatmaps.png)
+![mvtec heatmaps](01_mvtec_heatmaps.png)
 
-Notebook: [`01_patchcore_mvtec_screw`](../notebooks/s1/01_patchcore_mvtec_screw.ipynb)
+Notebook: [`01_patchcore_mvtec_screw`](01_patchcore_mvtec_screw.ipynb)
 </details>
 
 <details>
@@ -79,7 +79,7 @@ Notebook: [`01_patchcore_mvtec_screw`](../notebooks/s1/01_patchcore_mvtec_screw.
 | 82, 1920x1080, 1-6 screws each | 64 in Label Studio | 51 train / 13 val | 103 good / 60 defect |
 
 <!-- PLACEHOLDER -->
-![label studio](../media/screenshots/label_studio.png)
+![label studio](label_studio.png)
 </details>
 
 <details>
@@ -94,9 +94,9 @@ Notebook: [`01_patchcore_mvtec_screw`](../notebooks/s1/01_patchcore_mvtec_screw.
 Finds every screw. mAP50-95 is lower because straight boxes fit diagonal screws loosely. Validation is small and from the same session, so optimistic. The confidence on each box means "is a screw", not "is good".
 
 <!-- PLACEHOLDER -->
-![yolo](../results/s1/02_yolo_val_predictions.png)
+![yolo](02_yolo_val_predictions.png)
 
-Notebook: [`02_yolo_screws`](../notebooks/s1/02_yolo_screws.ipynb)
+Notebook: [`02_yolo_screws`](02_yolo_screws.ipynb)
 </details>
 
 <details>
@@ -111,7 +111,7 @@ Notebook: [`02_yolo_screws`](../notebooks/s1/02_yolo_screws.ipynb)
 
 What remains is a **capture** problem, turned into a protocol: fixed camera and light, plain background, 1-2 horizontal screws per photo, part id in the file name.
 
-Notebook: [`03_patchcore_own_screws`](../notebooks/s1/03_patchcore_own_screws.ipynb) (`SQUARE=True` for 03b)
+Notebook: [`03_patchcore_own_screws`](03_patchcore_own_screws.ipynb) (`SQUARE=True` for 03b)
 </details>
 
 <details>
