@@ -1,41 +1,16 @@
-# Industrial AI Operations Copilot · QEdge
+<h1 align="left"><b>QEdge · Industrial AI Operations</b></h1>
 
-**Automated visual inspection for industrial parts, built stage by stage from the model to the plant.**
+<p align="center">
+  <img src="qedge_hero.svg" width="100%" alt="QEdge: Inspect, Decide, Connect, Report">
+</p>
 
-YOLO finds each screw, PatchCore judges it OK / NOK, and the result flows from an edge node through MQTT and an LTE IoT gateway to the cloud, with a desktop app for the operator.
+YOLO finds each screw, PatchCore judges it OK / NOK, and the result flows from an edge node through MQTT and an LTE IoT gateway to the cloud, with a desktop app for the operator. Built stage by stage, from the model to the plant.
 
 > Showcase repository: goals, architecture, results and the notebooks behind them. Production source code is private.
 
+### Architecture
 
-```mermaid
-flowchart LR
-  CAM["Camera"] --> V["Vision<br/>YOLO + PatchCore"]
-  V --> N["Edge node<br/>API + local storage"]
-  N --> HMI["Operator app<br/>QEdge"]
-  N --> MQ["MQTT"]
-  MQ --> GW["IoT gateway<br/>LTE"]
-  GW --> CL["Cloud<br/>Pub/Sub + BigQuery"]
-  N --> AU["Automation + RAG<br/>n8n"]
-```
-<p align="center">
-  <img src="docs/diagrams/qedge_hero.svg" width="100%" alt="QEdge: Inspect, Decide, Connect, Report">
-</p>
-
-<details>
-<summary><b>Technical view</b></summary>
-
-```mermaid
-flowchart LR
-  CAM["Camera"] --> V["Vision<br/>YOLO + PatchCore"]
-  V --> N["Edge node<br/>API + local storage"]
-  N --> HMI["Operator app<br/>QEdge"]
-  N --> MQ["MQTT"]
-  MQ --> GW["IoT gateway<br/>LTE"]
-  GW --> CL["Cloud<br/>Pub/Sub + BigQuery"]
-  N --> AU["Automation + RAG<br/>n8n"]
-```
-
-</details>
+<p align="center"><img src="qedge_architecture.svg" width="100%" alt="QEdge architecture"></p>
 
 ## Stages
 
@@ -69,6 +44,3 @@ Each release (`v01`, `v02`, …) is a snapshot of the repository at the end of a
 Automation engineer moving into industrial AI: computer vision at the edge, IIoT and LLM-based operations tooling.
 <!-- PLACEHOLDER: LinkedIn / email -->
 
-
-
-![Uploading qedge_hero.svg…]()
