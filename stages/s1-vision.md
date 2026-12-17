@@ -108,7 +108,7 @@ Finds every screw. mAP50-95 is lower because straight boxes fit diagonal screws 
 
 What remains is a **capture** problem, turned into a protocol: fixed camera and light, plain background, 1-2 horizontal screws per photo, part id in the file name.
 
-Hands-on notebook: [`man_01_patchcore_eng`](../notebooks/man_01_patchcore_eng.ipynb) rebuilds the PatchCore score by hand (features → memory bank → nearest neighbour) on the production model and matches Anomalib exactly.
+Hands-on notebook: [`man_01_patchcore_eng`](../notebooks/man_01_patchcore_eng_git.ipynb) rebuilds the PatchCore score by hand (features → memory bank → nearest neighbour) on the production model and matches Anomalib exactly.
 </details>
 
 <details>
