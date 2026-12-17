@@ -66,9 +66,10 @@ A public reference before touching my own data.
 | 0.966 | 0.955 | 0.989 |
 
 <!-- PLACEHOLDER: 3-4 heatmaps -->
-![mvtec heatmaps](01_mvtec_heatmaps.png)
 ![mvtec heatmaps](001_neck.png)
 ![mvtec heatmaps](002_good.png)
+![mvtec heatmaps](003_front.png)
+![mvtec heatmaps](004_thread.png)
 
 </details>
 
@@ -80,7 +81,7 @@ A public reference before touching my own data.
 | 82, 1920x1080, 1-6 screws each | 64 in Label Studio | 51 train / 13 val | 103 good / 60 defect |
 
 <!-- PLACEHOLDER -->
-![label studio](label_studio.png)
+![label studio](LabelStudio_defect.png)
 </details>
 
 <details>
