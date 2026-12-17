@@ -68,7 +68,6 @@ A public reference before touching my own data.
 <!-- PLACEHOLDER: 3-4 heatmaps -->
 ![mvtec heatmaps](01_mvtec_heatmaps.png)
 
-Notebook: [`01_patchcore_mvtec_screw`](01_patchcore_mvtec_screw.ipynb)
 </details>
 
 <details>
@@ -94,9 +93,8 @@ Notebook: [`01_patchcore_mvtec_screw`](01_patchcore_mvtec_screw.ipynb)
 Finds every screw. mAP50-95 is lower because straight boxes fit diagonal screws loosely. Validation is small and from the same session, so optimistic. The confidence on each box means "is a screw", not "is good".
 
 <!-- PLACEHOLDER -->
-![yolo](02_yolo_val_predictions.png)
+![yolo](02_yolo_val_predictions.jpg)
 
-Notebook: [`02_yolo_screws`](02_yolo_screws.ipynb)
 </details>
 
 <details>
@@ -111,7 +109,7 @@ Notebook: [`02_yolo_screws`](02_yolo_screws.ipynb)
 
 What remains is a **capture** problem, turned into a protocol: fixed camera and light, plain background, 1-2 horizontal screws per photo, part id in the file name.
 
-Notebook: [`03_patchcore_own_screws`](03_patchcore_own_screws.ipynb) (`SQUARE=True` for 03b)
+Hands-on notebook: [`man_01_patchcore_eng`](man_01_patchcore_eng.ipynb) rebuilds the PatchCore score by hand (features → memory bank → nearest neighbour) on the production model and matches Anomalib exactly.
 </details>
 
 <details>
