@@ -67,6 +67,8 @@ A public reference before touching my own data.
 
 <!-- PLACEHOLDER: 3-4 heatmaps -->
 ![mvtec heatmaps](01_mvtec_heatmaps.png)
+![mvtec heatmaps](001_neck.png)
+![mvtec heatmaps](002_good.png)
 
 </details>
 
