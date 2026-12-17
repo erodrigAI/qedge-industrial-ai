@@ -96,7 +96,7 @@ A public reference before touching my own data.
 Finds every screw. mAP50-95 is lower because straight boxes fit diagonal screws loosely. Validation is small and from the same session, so optimistic. The confidence on each box means "is a screw", not "is good".
 
 <!-- PLACEHOLDER -->
-![yolo](02_yolo_val_predictions.jpg)
+![yolo](val_batch0_pred.jpg)
 
 </details>
 
