@@ -134,9 +134,9 @@ Each tool was also used by hand, outside the application, to understand and veri
 
 | Notebook | What it shows |
 |---|---|
-| [`man_02_openvino_eng`](../notebooks/man_02_openvino_eng.ipynb) | Export to OpenVINO, inspect the graph, benchmark CPU vs iGPU, find the resize bug |
-| [`man_03_mqtt_eng`](../notebooks/man_03_mqtt_eng.ipynb) | Retained messages, QoS, Last Will timing, LTE data cost |
-| [`man_04_yolo_openvino_eng`](../notebooks/man_04_yolo_openvino_eng.ipynb) | Root cause of the missed screw and comparison of fixes |
+| [`man_02_openvino_eng`](../notebooks/man_02_openvino_eng_git.ipynb) | Export to OpenVINO, inspect the graph, benchmark CPU vs iGPU, find the resize bug |
+| [`man_03_mqtt_eng`](../notebooks/man_03_mqtt_eng_git.ipynb) | Retained messages, QoS, Last Will timing, LTE data cost |
+| [`man_04_yolo_openvino_eng`](../notebooks/man_04_yolo_openvino_eng_git.ipynb) | Root cause of the missed screw and comparison of fixes |
 </details>
 
 ## 5. Outcome
