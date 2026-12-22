@@ -34,9 +34,8 @@ Each release (`v01`, `v02`, …) is a snapshot of the repository at the end of a
 ├── README.md        ← this page
 ├── stages/          ← one page per stage
 ├── docs/diagrams/   ← architecture diagrams
-├── notebooks/       ← executed notebooks, grouped by stage
-├── results/         ← figures and metric tables, by stage
-└── media/           ← screenshots, GIFs, videos
+├── images/          ← screenshots and result figures, by stage
+└── notebooks/       ← executed notebooks
 ```
 
 ## About
