@@ -49,7 +49,7 @@ The textbook setup for "no lost messages" is a persistent session, a fixed clien
 
 The cause is a race at reconnect: the broker delivers the queued messages as soon as the client connects, and any message that arrives before the workflow's handler is registered is acknowledged and dropped. I reproduced it with a test client: handler registered before connecting, 5/5; registered 50 ms after, **0/5**.
 
-The fix doesn't depend on n8n: the node already keeps every part in its own database, so a **reconciliation script** compares node and PostgreSQL and republishes the missing parts with their original timestamp. After each of the three outages it recovered all of them, and node = database. **Lesson: don't trust delivery guarantees across a component you don't control; reconcile against the source of truth.**
+The fix doesn't depend on n8n: the node already keeps every part in its own database, so a **reconciliation script**, now scheduled every hour, compares node and PostgreSQL and republishes the missing parts with their original timestamp. After each of the three outages it recovered all of them, and node = database. **Lesson: don't trust delivery guarantees across a component you don't control; reconcile against the source of truth.**
 
 <details>
 <summary><b>Step 1 · Plant platform: PostgreSQL + n8n in Docker</b></summary>
@@ -118,7 +118,8 @@ The live view runs at 1920×1080, the same resolution as training. Threshold 0.5
 
 - ✅ Parts and heartbeats in PostgreSQL without duplicates; missing parts found and restored by reconciliation.
 - ✅ Outage losses found (12 of 15), root cause reproduced, and recovered by reconciliation.
-- ⏭️ Schedule the reconciliation (hourly), and let the % NOK alert re-check parts that arrive late.
+- ✅ Reconciliation scheduled every hour; first scheduled run: 677 = 677 parts, nothing missing.
+- ⏭️ Let the % NOK alert re-check parts that arrive late.
 - ✅ Hourly summary and % NOK alert, consistent with the operator app.
 - ✅ Inspection node unchanged.
 - ⚠️ Live false NOKs from lighting mismatch: retrain on live-camera photos (planned).
