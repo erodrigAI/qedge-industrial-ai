@@ -8,6 +8,8 @@
 |---|---|---|
 | **20/20** on a 20-question evaluation, with citations · US$ 0.0099 for all 20 | 3 read-only tools: documents, inspection data, device status | Per lot, Markdown + PDF, Spanish or English · ~US$ 0.001 each |
 
+> **How it runs today:** from backend command-line tools, with no front end or UI yet. Questions are free text, but the answers follow fixed rules: documentation answers come only from the indexed documents, numbers come from fixed SQL queries through a read-only database user, and the model never writes SQL. QEdge screens for this are in the backlog.
+
 ---
 
 ## 1. Goal

@@ -22,7 +22,7 @@ Each stage has its own page with the same structure: goal → challenges → arc
 | S2 | [Integration](stages/s2-integration.md) | Inspection API, desktop app, MQTT, IoT gateway, OpenVINO | ~1.3 s per photo on a laptop · no lost results offline | ✅ v02 |
 | S3 | [Analytics](stages/s3-analytics.md) | n8n + PostgreSQL: every part and heartbeat stored, hourly summary, % NOK alert | 177 = 177 parts · outage losses recovered by reconciliation | ✅ v03 |
 | S4 | [RAG + agent](stages/s4-rag-agent.md) | Document Q&A with citations, LangGraph agent, inspection reports, Langfuse tracing | 20/20 on the Q&A evaluation · report per lot | ✅ v04 |
-| S5 | Human approval | Two agents propose and review actions; a person approves | | 🔜 |
+| S5 | [Human approval](stages/s5-human-approval.md) | Two agents propose and review actions; a person approves | bad proposals stopped 3/3 in every run · ≈ US$ 0.0007 per action | ✅ v05 |
 | S6 | Production readiness | CI, API in Docker, end-to-end test, C4 and ADRs | | 🔜 |
 | S7 | Edge | Jetson Orin Nano, real inspection station | | ⏳ |
 
