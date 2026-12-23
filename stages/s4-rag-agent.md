@@ -112,7 +112,7 @@ The number comes from the SQL tool and every step from the manual is cited: the 
 
 One command produces the report for a lot or a time range, following a fixed format: numbers by SQL, one model call for diagnosis and recommendations, saved as Markdown, PDF and a database row. Example: lot SCR-261209-01, cost US$ 0.00106 (one model call). The numbers in the summary carry no citations because they come from SQL; procedure citations go in causes and recommendations.
 
-<p align="center"><img src="../images/s4/report_page1.png" width="75%" alt="Inspection report, first page (Spanish)"></p>
+<p align="center"><img src="../images/s4/report_page1.png" width="75%" alt="Inspection report, first page (excerpt)"></p>
 
 Note: this lot is a **replayed** test lot, not real production, and temperature and humidity come from a simulated sensor. The high % NOK reflects the test conditions.
 </details>
@@ -133,6 +133,8 @@ A 20-question evaluation set with expected source and section (goal: 80 %).
 History: 19/20 → 20/20 after fixing a badly framed question, then 19/20 → 20/20 on the closing day after reindexing. Agent test questions (documents, data, mixed) each used the right tool, with numbers matching the database view; cost US$ 0.0006–0.0008 per question. Traces in Langfuse show tokens, cost and retrieved chunks per answer. 134 automated tests, none of which call the model.
 
 ![Langfuse trace of an agent question](../images/s4/langfuse_trace.png)
+
+<sub>Trace of the mixed agent question above (UI text in Spanish).</sub>
 
 The trace shows where the time goes: **25.8 s** in total for the mixed question, of which the document search took **17.9 s**, the inspection query 2.1 s and the two model calls 1.4 s and 2.1 s. The model is not the bottleneck; retrieval is, and that is the next thing to optimize (cause not yet confirmed).
 </details>
