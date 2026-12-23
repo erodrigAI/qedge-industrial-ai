@@ -23,7 +23,7 @@ Each stage has its own page with the same structure: goal → challenges → arc
 | S3 | [Analytics](stages/s3-analytics.md) | n8n + PostgreSQL: every part and heartbeat stored, hourly summary, % NOK alert | 177 = 177 parts · outage losses recovered by reconciliation | ✅ v03 |
 | S4 | [RAG + agent](stages/s4-rag-agent.md) | Document Q&A with citations, LangGraph agent, inspection reports, Langfuse tracing | 20/20 on the Q&A evaluation · report per lot | ✅ v04 |
 | S5 | [Human approval](stages/s5-human-approval.md) | Two agents propose and review actions; a person approves | bad proposals stopped 3/3 in every run · ≈ US$ 0.0007 per action | ✅ v05 |
-| S6 | Production readiness | CI, API in Docker, end-to-end test, C4 and ADRs | | 🔜 |
+| S6 | [Production readiness](stages/s6-production-readiness.md) | CI, API in Docker, end-to-end test with a human decision, C4 and ADRs | 9/9 links end to end · 224 tests on the PC + CI on every push | ✅ v06 |
 | S7 | Edge | Jetson Orin Nano, real inspection station | | ⏳ |
 
 Each release (`v01`, `v02`, …) is a snapshot of the repository at the end of a stage.

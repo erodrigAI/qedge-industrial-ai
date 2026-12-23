@@ -143,6 +143,7 @@ Cost: about US$ 0.0007 per action (proposal ≈ US$ 0.0005–0.0007, review ≈ 
 - ✅ A person approves or rejects once; only approved actions are published.
 - ✅ Versioned manual, replaceable without code changes.
 - ⏭️ Approve / reject and manual buttons in the operator app; notify on approval through n8n.
+- ⏭️ Known limit, kept for the backlog: for a case the manual doesn't cover, the agent must still pick one of the 4 actions and can't say "I don't know"; nothing runs without approval and the proposal stays pending. Planned: an "escalate to a person" row in the manual, plus pending proposals shown in QEdge.
 
 **Next stage → S6 · Production readiness:** CI, the API in Docker, an end-to-end test with a human decision, and C4 + ADRs.
 
