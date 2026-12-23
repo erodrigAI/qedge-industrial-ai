@@ -20,10 +20,10 @@ Each stage has its own page with the same structure: goal → challenges → arc
 |---|---|---|---|---|
 | S1 | [Vision](stages/s1-vision.md) | Two-stage inspection: YOLO26n detects, PatchCore judges | mAP50 1.0 · AUROC 0.905 on own parts | ✅ v01 |
 | S2 | [Integration](stages/s2-integration.md) | Inspection API, desktop app, MQTT, IoT gateway, OpenVINO | ~1.3 s per photo on a laptop · no lost results offline | ✅ v02 |
-| S3 | Automation + RAG | n8n orchestration, PostgreSQL, analytics, document Q&A | | 🔜 |
-| S4 | LLMOps | Tracing and evaluation of the LLM parts | | 🔜 |
-| S5 | Agents | Operations agent calling the inspection system | | 🔜 |
-| S6 | Cloud | Inspection results to BigQuery, NOK images to storage | | ⏳ |
+| S3 | [Analytics](stages/s3-analytics.md) | n8n + PostgreSQL: every part and heartbeat stored, hourly summary, % NOK alert | 177 = 177 parts · outage losses recovered by reconciliation | ✅ v03 |
+| S4 | RAG + agent | Document Q&A with citations, LangGraph agent, inspection reports, Langfuse tracing | | 🔜 |
+| S5 | Human approval | Two agents propose and review actions; a person approves | | 🔜 |
+| S6 | Production readiness | CI, API in Docker, end-to-end test, C4 and ADRs | | 🔜 |
 | S7 | Edge | Jetson Orin Nano, real inspection station | | ⏳ |
 
 Each release (`v01`, `v02`, …) is a snapshot of the repository at the end of a stage.
