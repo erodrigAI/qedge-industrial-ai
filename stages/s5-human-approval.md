@@ -52,6 +52,10 @@ The two evaluation cases where the right answer was *no action* kept failing, an
 
 I clarified only that row (fewer parts than the alert minimum, or the quality lead already decided on the lot), replacing the manual with **no change to prompts, code or test cases**. The proposals for those cases became consistent, and the evaluation went from 3/5 to 4/5 and 5/5.
 
+<img src="../docs/diagrams/s5_manual_actions.svg" alt="Actions table of the reference manual, with the clarified no-action row highlighted and its old wording" width="100%">
+
+<sub>The actions table of the reference manual (translated). The manual is a sample document written for this PoC, not a real plant procedure, and its roles are generic.</sub>
+
 The **second agent** showed its value in the same lot (6 NOK of 8 parts, below the 10-part minimum): with the old manual, agent 1 proposed blocking the lot; the reviewer, with its own SQL, **objected** and suggested no action, and the person rejected it. With the clarified manual, agent 1 proposed no action, the reviewer agreed, and it was approved.
 
 **Lesson: when an agent follows written procedures, ambiguous wording shows up as inconsistent behaviour. Fix the procedure first, and keep an independent check and a human decision.** (Small sample: 5 evaluation cases.)
@@ -60,6 +64,8 @@ The **second agent** showed its value in the same lot (6 NOK of 8 parts, below t
 <summary><b>Step 1 · Reference manual</b></summary>
 
 A Markdown manual with a required actions table. It can be viewed and replaced through the API; on upload it is validated (format, title, actions table, unique snake_case ids), the previous version is archived, and only the manual is reindexed for the RAG. Agents read it; they never modify it.
+
+The actions table is shown in the key finding above. The rest of the manual covers typical screw defects, what OK / NOK / EMPTY mean, what to do when a lot has high NOK, and who to notify.
 </details>
 
 <details>
