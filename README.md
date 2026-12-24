@@ -40,5 +40,6 @@ Each release (`v01`, `v02`, …) is a snapshot of the repository at the end of a
 
 ## About
 
-Automation engineer moving into industrial AI: computer vision at the edge, IIoT and LLM-based operations tooling.
+Engineering and technology professional with over a decade of experience in intelligent systems and industrial automation, combining AI engineering, industrial systems architecture, OT/IT integration, and digital transformation.
+Focused on designing and implementing AI-driven solutions that connect industrial operations, technology, and business objectives.
 <!-- PLACEHOLDER: LinkedIn / email -->
